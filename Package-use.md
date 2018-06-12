@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. Clone the repository ( [link](https://github.com/Vangelys/CoreNLP-Semafor-Pipeline.git));
+1. Clone the repository ([link](https://github.com/Vangelys/CoreNLP-Semafor-Pipeline.git));
 
 2. Open a terminal in CoreNLP-Semafor-Pipeline;
 
