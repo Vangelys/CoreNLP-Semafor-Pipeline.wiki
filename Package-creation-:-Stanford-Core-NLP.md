@@ -38,7 +38,7 @@ I will detail here all the elements of the order:
 	3. pos : POS-Tagging text
 	4. depparse : parser depending on dependencies, this is the function that interests us. **CAUTION** : this function needs the previous 3 to work.
 
-7. -file test1.txt: file path to be processed
+7. `-file test1.txt`: file path to be processed
 
 -------------------------------------------------
 ## Appendix 1: useful websites
