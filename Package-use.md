@@ -1,4 +1,6 @@
-# Setup
+#Package use
+
+## Setup
 
 1. Clone the repository ( [link](https://github.com/Vangelys/CoreNLP-Semafor-Pipeline.git));
 
@@ -10,7 +12,7 @@
 
 The pipeline is ready !
 
-# Use
+## Use
 
 1. Place your document in the folder `data` (this document must be a plain text file);
 
