@@ -49,8 +49,7 @@ You can train / retrain some annotators from Stanford Core NLP. Each of them has
 
 2. **Named Entity Recognition** : click [here](https://stanfordnlp.github.io/CoreNLP/ner.html), category *Training or retraining new models*;
 
-3. **Coref** : click [here](https://stanfordnlp.github.io/CoreNLP/coref.html), category *Training New Models
-*.
+3. **Coref** : click [here](https://stanfordnlp.github.io/CoreNLP/coref.html), category *Training New Models*.
 
 -------------------------------------------------
 ## Appendix 1: useful websites
