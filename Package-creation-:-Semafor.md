@@ -17,7 +17,7 @@ From there, 2 cases of figures:
 2. Otherwise, one solution is to install all the dependencies by hand, since the posting of [maven](https://repo.maven.apache.org/maven2/). When done, restart the maven command (see appendix 1)
 
 -------------------------------------------------- --------------
-## USE
+## USE PARSER
 
 SEMAFOR requires a CONLLU input file (for format conversion, see USEFUL SITES). It is possible to couple it with a parser producing this type of file, here the StanfordCoreNLP. Its use is via a script, present in the bin folder of Semafor.
 
@@ -36,6 +36,9 @@ SEMAFOR requires a CONLLU input file (for format conversion, see USEFUL SITES). 
 	4. `[language]` = language of the document, with `[a=arabic] [c=chinese] [e=english] [f=french] [g=german] [s=spanish]`. **CAUTION** : the language package must be download before the process, usually during the install.
 
 This process need 2MiB of free RAM, else it will not work.
+
+-------------------------------------------------- --------------
+## USE TRAINER
 
 If you want to retrain Semafor, you will find all informations [here](https://github.com/Noahs-ARK/semafor/blob/master/training/README.md).
 
