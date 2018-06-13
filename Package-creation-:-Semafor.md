@@ -14,7 +14,7 @@ From there, 2 cases of figures:
 
 1. If it compiles well, so much the better, Semafor is ready to be used!
 
-2. Otherwise, one solution is to install all the dependencies by hand, since the posting of [maven](https://repo.maven.apache.org/maven2/). When done, restart the maven command (see appendix 1)
+2. Otherwise, one solution is to install all the dependencies by hand, since the repository of [maven](https://repo.maven.apache.org/maven2/). When done, restart the maven command (see appendix 1)
 
 -------------------------------------------------- --------------
 ## USE PARSER
@@ -29,13 +29,15 @@ SEMAFOR requires a CONLLU input file (for format conversion, see USEFUL SITES). 
 	
 	1. `[input]` = name of your document (exemple : `test.txt`);
 
-	2. `[output]` = path and name of your output (exemple : `data/test.out.xml`). **CAUTION** : this document must be in `.xml` and it must not exist;
+	2. `[output]` = path and name of your output (exemple : `data/test.out.json`). **CAUTION** : this document must be in `.json` and it must not exist;
 
 	3. `[number of threads]` = number of threads used in the process, usually at least 2;
 
 	4. `[language]` = language of the document, with `[a=arabic] [c=chinese] [e=english] [f=french] [g=german] [s=spanish]`. **CAUTION** : the language package must be download before the process, usually during the install.
 
 This process need 2MiB of free RAM, else it will not work.
+
+**Example** : `./bin/runSemafor.sh arabic.txt data/arabic.out.json 2 a`
 
 -------------------------------------------------- --------------
 ## USE TRAINER
