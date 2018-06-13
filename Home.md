@@ -4,7 +4,7 @@
 
 ## Presentation
 
-This repository regroup all my work that I've done during my Bachelor's internship in the Synalp team, at LORIA, Nancy. All this pipeline was done on a acer swift 1, with a Intel Pentium N4200 and 4go RAM. 
+This repository regroup all my work that I've done during my Bachelor's internship in the Synalp team, at LORIA, Nancy. All this pipeline was done on an acer swift 1, with a Intel Pentium N4200 and 4go RAM. 
 
 ## Subject
 
@@ -15,4 +15,4 @@ More specifically, it will develop an application based on the following modules
 
 2. SEMAFOR semantic parser to compute, from syntactical structures, semantic structures (semantic frameworks)"
 
-(Yannick PARMENTIER, my internship supervisor)
+*Yannick PARMENTIER, my internship supervisor*
