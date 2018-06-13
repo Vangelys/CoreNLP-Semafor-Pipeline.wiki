@@ -37,6 +37,8 @@ SEMAFOR requires a CONLLU input file (for format conversion, see USEFUL SITES). 
 
 This process need 2MiB of free RAM, else it will not work.
 
+If you want to retrain Semafor, you will find all informations [here](https://github.com/Noahs-ARK/semafor/blob/master/training/README.md).
+
 -------------------------------------------------- --------------
 ## Appendix 1: Installing the maven dependencies
 
