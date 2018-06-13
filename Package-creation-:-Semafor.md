@@ -42,6 +42,11 @@ This process need 2MiB of free RAM, else it will not work.
 
 If you want to retrain Semafor, you will find all informations [here](https://github.com/Noahs-ARK/semafor/blob/master/training/README.md).
 
+--------------------------------------------------
+## INPUT FORMAT
+
+Semafor take a CONLLU file for input. For more informations about this format, click [here](http://universaldependencies.org/format.html).
+
 -------------------------------------------------- --------------
 ## Appendix 1: Installing the maven dependencies
 
