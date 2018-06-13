@@ -11,7 +11,7 @@
 StanfordCoreNLP is ready to use.
 
 -------------------------------------------------- --------------
-## USE :
+## USE PARSER:
 
 To use StanfordCoreNLP, there are two methods: either use command lines or use scripts. Here is an example of a "basic" command:
 
@@ -39,6 +39,18 @@ I will detail here all the elements of the order:
 	4. depparse : parser depending on dependencies, this is the function that interests us. **CAUTION** : this function needs the previous 3 to work.
 
 7. `-file test1.txt`: file path to be processed
+
+-------------------------------------------------
+## USE TRAINER:
+
+You can train / retrain some annotators from Stanford Core NLP. Each of them has a different method, all informations are in specific documentation:
+
+1. **Dependency parser** : click [here](https://stanfordnlp.github.io/CoreNLP/depparse.html), category *Training a model*;
+
+2. **Named Entity Recognition** : click [here](https://stanfordnlp.github.io/CoreNLP/ner.html), category *Training or retraining new models*;
+
+3. **Coref** : click [here](https://stanfordnlp.github.io/CoreNLP/coref.html), category *Training New Models
+*.
 
 -------------------------------------------------
 ## Appendix 1: useful websites
