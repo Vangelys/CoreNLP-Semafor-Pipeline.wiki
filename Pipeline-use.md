@@ -1,4 +1,4 @@
-# Package use
+# Pipeline use
 
 ## Setup
 
@@ -29,3 +29,11 @@ The pipeline is ready !
 	4. `[language]` = language of the document, with `[a=arabic] [c=chinese] [e=english] [f=french] [g=german] [s=spanish]`. **CAUTION** : the language package must be download before the process, usually during the install.
 
 This process need 2MiB of free RAM, else it will not work.
+
+## Report
+
+After the process of the pipeline, who will find 2 reports at the root of the repository : 
+
+1. A markdown report with some statistics on the primary corpus and on the semantic analysis;
+
+2. A LateX-formated report with the aligned data (sentence per sentence) and all the sentences with at least one recognized frame.
